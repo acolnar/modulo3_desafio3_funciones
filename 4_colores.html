@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="blue" style="height: 200px; width: 200px; background: blue;"></div>
+    <div id="red" style="height: 200px; width: 200px; background: red;"></div>
+    <div id="green" style="height: 200px; width: 200px; background: green;"></div>
+    <div id="yellow" style="height: 200px; width: 200px; background: yellow;"></div>
+    <script>
+        let blue = document.getElementById('blue');
+        let red = document.getElementById('red');
+        let green = document.getElementById('green');
+        let yellow = document.getElementById('yellow');
+
+        blue.addEventListener('click', function(){
+            blue.style.backgroundColor = "black";
+        });
+        red.addEventListener('click', function(){
+            red.style.backgroundColor = "black";
+        });
+        green.addEventListener('click', function(){
+            green.style.backgroundColor = "black";
+        });
+        yellow.addEventListener('click', function(){
+            yellow.style.backgroundColor = "black";
+        });
+    </script>
+</body>
+</html>
